@@ -1,0 +1,317 @@
+/*
+   Brew and Pop colour palette
+   Main (berry):   #6B2150
+   Accent (green): #3F6B3A
+   Background:     #FFF8EE
+   Text:           #2B2230
+   Cards:          #FFFFFF
+*/
+
+/* Mobile styles come first */
+body {
+    margin: 0;
+    background-color: #FFF8EE;
+    color: #2B2230;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1, h2, h3, .brand {
+    font-family: "Playfair Display", Georgia, serif;
+    color: #6B2150;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+/* Keeps lines short enough to read comfortably */
+p {
+    max-width: 28em;
+}
+
+a {
+    color: #6B2150;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+a:hover {
+    color: #3F6B3A;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section {
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+.center {
+    text-align: center;
+}
+
+/* Header and navigation */
+.site-header {
+    position: sticky;
+    top: 0;
+    background-color: white;
+    box-shadow: 0 2px 8px rgb(210, 200, 205);
+}
+
+.header-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.brand {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.menu-toggle {
+    padding: 12px 16px;
+    font-size: 16px;
+    background-color: #6B2150;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.navbar {
+    display: none;
+    width: 100%;
+}
+
+.navbar.open {
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar a {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.navbar a.active {
+    background-color: #6B2150;
+    color: white;
+}
+
+/* Hero */
+.hero {
+    background-color: #F3E3EC;
+    padding: 48px 0;
+    text-align: center;
+}
+
+.hero p {
+    margin: 0 auto 24px;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    margin: 6px;
+    padding: 14px 24px;
+    background-color: #6B2150;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #3F6B3A;
+    color: white;
+}
+
+/* Cards and photos */
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border: 2px solid white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgb(225, 215, 220);
+    transition: box-shadow 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    border-color: #3F6B3A;
+    box-shadow: 0 8px 20px rgb(200, 185, 195);
+}
+
+.photo {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Photos with a fixed shape, so mixed photos line up */
+.photo-fixed {
+    display: block;
+    height: 220px;
+    object-fit: cover;
+}
+
+.gallery-item {
+    margin: 0;
+}
+
+.gallery-item figcaption {
+    margin-top: 8px;
+    font-weight: 700;
+    color: #6B2150;
+}
+
+.note {
+    margin-top: 24px;
+    font-size: 14px;
+}
+
+/* Menu: name and price only */
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 20px;
+}
+
+.menu-item h3 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.menu-item .price {
+    margin: 0;
+    font-weight: 700;
+    color: #3F6B3A;
+    white-space: nowrap;
+}
+
+.chips {
+    margin-top: 16px;
+}
+
+.chip {
+    display: inline-block;
+    margin: 4px 4px 4px 0;
+    padding: 6px 14px;
+    background-color: #F3E3EC;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.chip:hover {
+    background-color: #6B2150;
+    color: white;
+}
+
+html {
+    scroll-padding-top: 90px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    max-width: 600px;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #6B2150;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Form */
+.contact-form {
+    max-width: 500px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 12px;
+}
+
+/* 90% leaves room for padding, so nothing scrolls sideways */
+.contact-form input {
+    display: block;
+    width: 90%;
+    margin-top: 4px;
+    padding: 12px;
+    border: 1px solid #6B2150;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.contact-form .radio {
+    display: inline;
+    width: 20px;
+}
+
+.form-message {
+    color: #B00020;
+    font-weight: 700;
+}
+
+/* Footer */
+.footer {
+    background-color: #6B2150;
+    color: #FFF8EE;
+    padding: 24px 0;
+    text-align: center;
+}
+
+.footer p {
+    margin: 8px auto;
+}
+
+/* Tablet and desktop */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 46px;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .navbar, .navbar.open {
+        display: flex;
+        flex-direction: row;
+        width: auto;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
